@@ -1,8 +1,11 @@
 
 # Hangman Game
 
-An interactive implementation of the classic Hangman
- ord guessing game using Python and Streamlit.
+An interactive implementation of the classic Hangman guessing game using Python and Streamlit.
+
+Play the game directly in your browser:
+
+https://hangman-game-v2.streamlit.app/
 
 ## Overview
 
